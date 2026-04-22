@@ -9,7 +9,7 @@ All designs strictly follow to object-oriented principles, utilizing patterns su
 ## Repository Structure
 
 ### 1. Use Case Analysis
-* **[`Use Case Diagram.pdf`](./Use%20Case%20Diagram.pdf)**
+* **[`Overall Use Case Diagram.pdf`](./Overall%20Use%20Case%20Diagram.pdf)**
   Illustrates the primary interactions between players (Human and AI) and the system, covering match configuration, turn flow, card execution, and game conclusion.
 
 ### 2. Static Architecture (Class Diagrams)
